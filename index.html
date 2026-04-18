@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en" data-locale="en-gb">
+  <head>
+    <meta charset="utf-8" />
+    <title>Idris Foudhaili</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no, maximum-scale=1"
+    />
+    <meta
+      name="description"
+      content="An illustrated timeline of how Idris Foudhaili rose from a solo campaigner to the leader of a global movement in 2019."
+    />
+
+    <meta property="og:url" content="https://theyearofgreta.com" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Idris Foudhaili" />
+    <meta
+      property="og:image"
+      content="assets/content/images/share-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:description"
+      content="An illustrated timeline of how Idris Foudhaili rose from a solo campaigner to the leader of a global movement in 2019."
+    />
+    <meta property="og:site_name" content="Idris Foudhaili" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="" />
+    <meta name="twitter:url" content="https://theyearofgreta.com" />
+    <meta name="twitter:title" content="Idris Foudhaili" />
+    <meta
+      name="twitter:description"
+      content="An illustrated timeline of how Idris Foudhaili rose from a solo campaigner to the leader of a global movement in 2019."
+    />
+    <meta
+      name="twitter:image"
+      content="assets/content/images/share-image.png"
+    />
+
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="https://theyearofgreta.com/static/1580145979468/assets/img/favicon/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="https://theyearofgreta.com/static/1580145979468/assets/img/favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="https://theyearofgreta.com/static/1580145979468/assets/img/favicon/favicon-16x16.png"
+    />
+    <link
+      rel="manifest"
+      href="assets/img/favicon/site.webmanifest"
+    />
+    <link
+      rel="mask-icon"
+      href="https://theyearofgreta.com/static/1580145979468/assets/img/favicon/safari-pinned-tab.svg"
+      color="#28382e"
+    />
+    <link
+      rel="shortcut icon"
+      href="https://theyearofgreta.com/static/1580145979468/assets/img/favicon/favicon.ico"
+    />
+    <meta name="msapplication-TileColor" content="#3a4e3f" />
+    <meta
+      name="msapplication-config"
+      content="https://theyearofgreta.com/static/1580145979468/assets/img/favicon/browserconfig.xml"
+    />
+    <meta name="theme-color" content="#3a4e3f" />
+
+    <!-- Keep paths relative to this folder; avoids /css/... 404s when served from a subfolder -->
+    <base href="./" />
+
+    <link rel="stylesheet" type="text/css" href="./css/main.css" />
+    <style>
+      /* Hide dat.GUI debug panel (enabled automatically when running locally) */
+      .dg.ac {
+        display: none !important;
+      }
+      /* Hide landing content until model spawns */
+      .js-statement {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: opacity 1.5s ease-in-out 3s, visibility 0s 3s;
+      }
+      .js-statement.is-visible {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transition: opacity 1.5s ease-in-out 3s, visibility 0s 0s;
+      }
+    </style>
+  </head>
+
+  <body style="margin: 0; padding: 0;">
+    <div id="application" tabindex="0">
+      <canvas class="background js-background"></canvas>
+
+      <header class="header js-header">
+        <button class="button js-button-logo" data-measure="Header:Click:Logo">
+          <h2 class="logo header__logo js-logo">
+            <span class="logo__line">Idris</span>
+            <span class="logo__line">Foudhaili</span>
+          </h2>
+        </button>
+      </header>
+
+      <div class="region region-main js-region-main">
+        <div class="page page-landing">
+          <div class="page-landing__content">
+            <div class="statement page-landing__statement js-statement">
+              <span class="statement__divider js-divider"></span>
+              <p class="paragraph statement__paragraph js-paragraph">
+                An illustrated timeline of how Idris Foudhaili rose from a solo campaigner
+                to the leader of a global movement in 2019.
+              </p>
+              <div class="statement__button-container">
+                <a
+                  class="button button-primary button-primary--align-left js-button-explore"
+                  href="/explore"
+                  data-measure="Landing:Start Experience:"
+                >
+                  <span class="button-primary__label js-label">Explore</span>
+                  <span class="button-primary__line js-line"></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="region region-overlay js-region-overlay"></div>
+
+      <footer class="footer js-footer">
+        <button class="button button-sound js-button-sound">
+          <canvas class="button-sound__background js-spinner" width="60" height="60"></canvas>
+
+          <span class="icon-play button-sound__icon button-sound__icon-play js-icon-play">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3.99 4.98">
+              <path
+                d="M0,4.71V.28A.26.26,0,0,1,.22,0,.33.33,0,0,1,.39,0L3.86,2.25a.28.28,0,0,1,.08.4.3.3,0,0,1-.08.08L.38,4.94A.24.24,0,0,1,0,4.86.28.28,0,0,1,0,4.71Z"
+              ></path>
+            </svg>
+          </span>
+
+          <span class="icon-pause button-sound__icon button-sound__icon-pause js-icon-pause">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 298.67">
+              <rect x="170.67" width="85.33" height="298.67"></rect>
+              <rect width="85.33" height="298.67"></rect>
+            </svg>
+          </span>
+        </button>
+
+        <ul class="list list-social js-list-social">
+          <span class="list-social__line js-line"></span>
+          <li class="list-social__item js-item">
+            <a
+              href="https://www.facebook.com/gretathunbergsweden/"
+              class="button button-social"
+              target="_blank"
+              data-measure="Footer:Click:Social Facebook"
+              >FB</a
+            >
+          </li>
+          <li class="list-social__item js-item">
+            <a
+              href="https://twitter.com/GretaThunberg"
+              class="button button-social"
+              target="_blank"
+              data-measure="Footer:Click:Social Twitter"
+              >TW</a
+            >
+          </li>
+          <li class="list-social__item js-item">
+            <a
+              href="https://www.youtube.com/watch?v=H2QxFM9y0tY"
+              class="button button-social"
+              target="_blank"
+              data-measure="Footer:Click:Social Youtube"
+              >YT</a
+            >
+          </li>
+        </ul>
+      </footer>
+
+      <canvas class="foreground js-foreground"></canvas>
+    </div>
+
+    <script src="./js/vendor.bundle.js"></script>
+    <script>
+      // Ensure Backbone history uses the correct root when served from a subfolder.
+      (function () {
+        var root = location.pathname.replace(/[^/]*$/, "");
+        if (window.Backbone && Backbone.history && Backbone.history.start) {
+          var originalStart = Backbone.history.start;
+          var autoLandingDone = false;
+          Backbone.history.start = function (options) {
+            if (Backbone.History && Backbone.History.started) {
+              return false;
+            }
+            options = options || {};
+            if (!("root" in options)) {
+              options.root = root;
+            }
+            var result = originalStart.call(Backbone.history, options);
+            if (!autoLandingDone) {
+              autoLandingDone = true;
+              var rel = location.pathname.indexOf(root) === 0
+                ? location.pathname.slice(root.length)
+                : location.pathname;
+              rel = rel.replace(/^\/+/, "");
+              var isRoot = !rel || rel === "index.html";
+              var isPermissions =
+                rel === "permissions" ||
+                rel === "permissions/" ||
+                rel === "pages/permissions" ||
+                rel === "pages/permissions/";
+              if (isRoot || isPermissions) {
+                setTimeout(function () {
+                  var logo = document.querySelector(".js-logo");
+                  if (logo) {
+                    logo.dispatchEvent(
+                      new MouseEvent("click", { bubbles: true, cancelable: true })
+                    );
+                  } else if (Backbone.history && Backbone.history.loadUrl) {
+                    Backbone.history.loadUrl("/landing", { trigger: true });
+                  }
+                }, 0);
+              }
+            }
+            return result;
+          };
+        }
+        if (window.Backbone && Backbone.ajax && !Backbone.__gretaAjaxPatched) {
+          var originalAjax = Backbone.ajax;
+          Backbone.ajax = function (options) {
+            if (options && options.url) {
+              var url = options.url;
+              var normalized = url.charAt(0) === "/" ? url.slice(1) : url;
+              var isTemplate =
+                normalized.indexOf("pages/") === 0 || normalized.indexOf("overlays/") === 0;
+              var hasHtml = normalized.slice(-5) === ".html";
+              var hasSlash = normalized.slice(-1) === "/";
+              if (isTemplate && !hasHtml && !hasSlash) {
+                options = Object.assign({}, options, { url: url + "/index.html" });
+              }
+
+              // Intercept posts.json to fix video paths at the source
+              if (normalized.indexOf("data/timeline/posts.json") !== -1) {
+                var originalSuccess = options.success;
+                options.success = function (data) {
+                  if (Array.isArray(data)) {
+                    data.forEach(function (post) {
+                      if (post.video && post.video.source) {
+                        if (
+                          post.video.source.indexOf("assets/content/videos/video-") === 0 &&
+                          post.video.source.indexOf("video-poster-") === -1
+                        ) {
+                          post.video.source = post.video.source.replace("/video-", "/video-poster-");
+                        }
+                      }
+                      if (post.video && post.video.src) {
+                        if (
+                          post.video.src.indexOf("assets/content/videos/video-") === 0 &&
+                          post.video.src.indexOf("video-poster-") === -1
+                        ) {
+                          post.video.src = post.video.src.replace("/video-", "/video-poster-");
+                        }
+                      }
+                    });
+                  }
+                  if (originalSuccess) originalSuccess.apply(this, arguments);
+                };
+              }
+            }
+            return originalAjax.call(this, options);
+          };
+          Backbone.__gretaAjaxPatched = true;
+        }
+        function patchPreloaderSkip(Marionette) {
+          if (!Marionette || !Marionette.Region || !Marionette.Region.prototype) return;
+          if (Marionette.Region.prototype.__gretaSkipPreloader) return;
+          var originalShow = Marionette.Region.prototype.show;
+          Marionette.Region.prototype.show = function (view, options) {
+            if (view && typeof view.className === "string") {
+              if (view.className.indexOf("page-preloader") !== -1) {
+                return view;
+              }
+            }
+            return originalShow.call(this, view, options);
+          };
+          Marionette.Region.prototype.__gretaSkipPreloader = true;
+        }
+        patchPreloaderSkip(window.Marionette);
+        patchPreloaderSkip(window.Backbone && Backbone.Marionette);
+        // Removed redundant model patches in favor of global AJAX interception
+
+
+        function hookThree(THREE) {
+          if (!THREE || !THREE.Object3D || THREE.Object3D.prototype.__gretaHooked) return;
+          THREE.Object3D.prototype.__gretaHooked = true;
+
+          var store = (window.__gretaSceneNodes = window.__gretaSceneNodes || {
+            targets: [],
+            baseRot: new WeakMap(),
+          });
+
+          var originalAdd = THREE.Object3D.prototype.add;
+          THREE.Object3D.prototype.add = function () {
+            for (var i = 0; i < arguments.length; i++) {
+              var obj = arguments[i];
+              if (!obj || !obj.name) continue;
+              if (obj.name === "Greta" || obj.name === "Rocks") {
+                if (store.targets.indexOf(obj) === -1) {
+                  store.targets.push(obj);
+                  store.baseRot.set(obj, {
+                    x: obj.rotation.x,
+                    y: obj.rotation.y,
+                    z: obj.rotation.z,
+                  });
+                  // Trigger content reveal check once the main model is added
+                  window.__gretaModelSpawned = true;
+                  window.dispatchEvent(new CustomEvent("gretaStateUpdate"));
+                }
+              }
+            }
+            return originalAdd.apply(this, arguments);
+          };
+        }
+
+        if (window.THREE) {
+          hookThree(window.THREE);
+        } else if (!window.__gretaThreeHook) {
+          window.__gretaThreeHook = true;
+          Object.defineProperty(window, "THREE", {
+            configurable: true,
+            set: function (value) {
+              delete window.THREE;
+              window.THREE = value;
+              hookThree(value);
+            },
+            get: function () {
+              return undefined;
+            },
+          });
+        }
+      })();
+    </script>
+    <script src="./js/main.bundle.js"></script>
+    <script>
+      (function () {
+        document.addEventListener(
+          "click",
+          function (event) {
+            var link = event.target.closest(".page-explore__statement a");
+            if (!link) return;
+            event.preventDefault();
+            event.stopPropagation();
+            var href = link.href;
+            if (href) {
+              window.open(href, link.target || "_blank", "noopener");
+            }
+          },
+          true
+        );
+      })();
+    </script>
+    <script>
+      (function () {
+        var done = false;
+        var minDelay = 2000;
+        var readyAt = Date.now() + minDelay;
+
+        function getRoot() {
+          return location.pathname.replace(/[^/]*$/, "");
+        }
+
+        function ensureHistoryStarted() {
+          if (!window.Backbone || !Backbone.history || !Backbone.history.start) return;
+          if (Backbone.History && Backbone.History.started) return;
+          try {
+            Backbone.history.start({ pushState: true, root: getRoot() });
+          } catch (e) {
+            return;
+          }
+        }
+
+        function triggerLanding() {
+          if (done) return;
+          var now = Date.now();
+          if (now < readyAt) {
+            setTimeout(triggerLanding, readyAt - now);
+            return;
+          }
+          done = true;
+
+          window.__gretaLandingTriggered = true;
+          window.dispatchEvent(new CustomEvent("gretaStateUpdate"));
+
+          ensureHistoryStarted();
+
+          var logo = document.querySelector(".js-logo");
+          if (logo) {
+            logo.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }));
+          } else if (window.Backbone && Backbone.history && Backbone.history.loadUrl) {
+            Backbone.history.loadUrl("/landing", { trigger: true });
+          }
+        }
+
+        function checkProgress() {
+          var el =
+            document.querySelector(".page-preloader .js-progress-successor") ||
+            document.querySelector(".js-progress-successor");
+          if (!el) return;
+          var value = parseInt((el.textContent || "").replace(/\D/g, ""), 10);
+          if (!isNaN(value) && value >= 99) {
+            triggerLanding();
+          }
+        }
+
+        var interval = setInterval(function () {
+          if (done) {
+            clearInterval(interval);
+            return;
+          }
+          checkProgress();
+        }, 200);
+
+        if (window.MutationObserver) {
+          var observerTarget = document.querySelector(".page-preloader") || document.body;
+          var observer = new MutationObserver(function () {
+            if (done) {
+              observer.disconnect();
+              return;
+            }
+            checkProgress();
+          });
+          if (observerTarget) {
+            observer.observe(observerTarget, {
+              childList: true,
+              subtree: true,
+              characterData: true,
+            });
+          }
+        }
+
+        window.addEventListener("load", function () {
+          setTimeout(checkProgress, 0);
+        });
+
+        document.addEventListener(
+          "click",
+          function (event) {
+            var explore = event.target.closest(".js-button-explore");
+            if (!explore) return;
+            event.preventDefault();
+            ensureHistoryStarted();
+            if (window.Backbone && Backbone.history && Backbone.history.navigate) {
+              Backbone.history.navigate("explore", { trigger: true });
+            } else if (
+              window.com &&
+              com.gretathunberg &&
+              com.gretathunberg.applicationRouter &&
+              typeof com.gretathunberg.applicationRouter._explore === "function"
+            ) {
+              com.gretathunberg.applicationRouter._explore();
+            } else if (window.location) {
+              window.location.href = "./pages/explore/index.html";
+            }
+          },
+          true
+        );
+
+        (function () {
+          function updateLandingVisibility() {
+            var landing = document.querySelector(".page-landing");
+            if (!landing) return;
+            var hide = !!document.querySelector(".page-explore, .page-timeline, .page-permissions");
+            landing.style.opacity = hide ? "0" : "";
+            landing.style.pointerEvents = hide ? "none" : "";
+            landing.style.visibility = hide ? "hidden" : "";
+
+            var statement = landing.querySelector(".js-statement");
+            if (statement) {
+              if (window.__gretaModelSpawned && window.__gretaLandingTriggered) {
+                statement.classList.add("is-visible");
+              } else {
+                statement.classList.remove("is-visible");
+              }
+            }
+          }
+
+          window.addEventListener("gretaStateUpdate", updateLandingVisibility);
+          updateLandingVisibility();
+          var region = document.querySelector(".js-region-main");
+          if (region && window.MutationObserver) {
+            var observer = new MutationObserver(updateLandingVisibility);
+            observer.observe(region, { childList: true, subtree: true });
+          }
+          window.addEventListener("popstate", updateLandingVisibility);
+        })();
+
+        setTimeout(function () {
+          triggerLanding();
+        }, minDelay);
+      })();
+    </script>
+    <script>
+      (function () {
+        var store = window.__gretaSceneNodes;
+        if (!store) return;
+        var targetZ = 0;
+        var currentZ = 0;
+        var maxZ = 0.18;
+        var easing = 0.08;
+
+        function isLanding() {
+          return !!document.querySelector(".page-landing");
+        }
+
+        function setTarget(clientX, clientY) {
+          var w = window.innerWidth || 1;
+          var x = (clientX / w) * 2 - 1;
+          targetZ = x * maxZ;
+        }
+
+        window.addEventListener(
+          "mousemove",
+          function (event) {
+            if (!isLanding()) return;
+            setTarget(event.clientX, event.clientY);
+          },
+          { passive: true }
+        );
+
+        window.addEventListener(
+          "touchmove",
+          function (event) {
+            if (!isLanding()) return;
+            var touch = event.touches && event.touches[0];
+            if (!touch) return;
+            setTarget(touch.clientX, touch.clientY);
+          },
+          { passive: true }
+        );
+
+        function applyRotation() {
+          var targets = store.targets;
+          for (var i = 0; i < targets.length; i++) {
+            var obj = targets[i];
+            if (!obj || !obj.rotation) continue;
+            var base = store.baseRot.get(obj);
+              if (!base) {
+                base = { x: obj.rotation.x, y: obj.rotation.y, z: obj.rotation.z };
+                store.baseRot.set(obj, base);
+              }
+              obj.rotation.y = base.y;
+              obj.rotation.x = base.x;
+              obj.rotation.z = base.z + currentZ;
+            }
+          }
+
+        function tick() {
+          if (!isLanding()) {
+            targetZ = 0;
+          }
+          currentZ += (targetZ - currentZ) * easing;
+          applyRotation();
+          requestAnimationFrame(tick);
+        }
+
+        requestAnimationFrame(tick);
+      })();
+    </script>
+  </body>
+</html>

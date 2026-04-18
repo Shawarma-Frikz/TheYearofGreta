@@ -1,0 +1,30 @@
+<% var v = (typeof video !== "undefined" && video) ? video : {}; %>
+<div class="overlay-explore__background js-background"></div>
+
+<div class="overlay-explore__content js-content">
+    <div class="video-player overlay-explore__video-player js-video-player">
+        <div class="video-player__content js-content">
+            <video class="video-player__video js-video" playsinline>
+                <source src="<%= v.source || '' %>" type="video/mp4">
+            </video>
+            <img class="video-player__poster js-poster" src="<%= v.poster || '' %>" alt="carousel-six" />
+            <div class="video-player__progress js-progress">
+                <span class="video-player__progress-background"></span>
+                <span class="video-player__progress-highlight js-progress-highlight"></span>
+            </div>
+            <button class="button button-play js-button-play">
+                <span class="icon-play button-play__icon button-play__icon-play js-icon-play">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3.99 4.98"><defs><style>.cls-1{fill-rule:evenodd;}</style></defs><title>icon-play</title><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><path id="Shape_7_copy" data-name="Shape 7 copy" class="cls-1" d="M0,4.71V.28A.26.26,0,0,1,.22,0,.33.33,0,0,1,.39,0L3.86,2.25a.28.28,0,0,1,.08.4.3.3,0,0,1-.08.08L.38,4.94A.24.24,0,0,1,0,4.86.28.28,0,0,1,0,4.71Z"/></g></g></svg>
+                </span>
+                <span class="icon-pause button-play__icon button-play__icon-pause js-icon-pause">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 298.67"><title>icon-pause</title><g id="Layer_2" data-name="Layer 2"><g id="Capa_1" data-name="Capa 1"><rect x="170.67" width="85.33" height="298.67"/><rect width="85.33" height="298.67"/></g></g></svg>                </span>
+            </button>
+        </div>
+    </div>
+    <button class="button button-close js-button-close">
+        <div class="button-close__icon">
+            <span class="button-close__line"></span>
+            <span class="button-close__line"></span>
+        </div>
+    </button>
+</div>
